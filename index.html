@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backstop AI | AI Implementation &amp; Automation for Small Businesses — North San Diego County</title>
+<meta name="description" content="Fixed-price AI builds, websites that get found, and automation for North County small businesses. Built and tested by a QA engineer, monitored every month so it keeps working. Text (760) 410-6887.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://oballing88.github.io/backstop-ai-site/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230b1220'/><text x='32' y='44' font-size='24' font-family='Arial' font-weight='bold' fill='%232dd4bf' text-anchor='middle'>B/A</text></svg>">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Backstop AI — AI for your business that doesn't break in week two">
+<meta property="og:description" content="Fixed-price AI builds, websites that get found, and automation for North County small businesses. Built with QA discipline, watched every month.">
+<meta property="og:url" content="https://oballing88.github.io/backstop-ai-site/">
+<meta property="og:image" content="https://oballing88.github.io/backstop-ai-site/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://oballing88.github.io/backstop-ai-site/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ProfessionalService",
+  "name":"Backstop AI",
+  "description":"AI implementation, business websites, and automation for small businesses — fixed-price builds with QA-grade testing and monthly monitoring.",
+  "url":"https://oballing88.github.io/backstop-ai-site/",
+  "telephone":"+17604106887",
+  "priceRange":"$$",
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}],
+  "areaServed":[{"@type":"City","name":"Vista"},{"@type":"City","name":"Oceanside"},{"@type":"City","name":"Carlsbad"},{"@type":"City","name":"Escondido"},{"@type":"City","name":"Encinitas"},{"@type":"City","name":"San Marcos"},{"@type":"State","name":"California"}],
+  "knowsAbout":["AI implementation","test automation","business process automation","small business websites"]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#0b1220;        /* deep navy — hero/footer */
+    --panel:#111e36;      /* panel navy */
+    --teal:#2dd4bf;       /* accent */
+    --teal-dark:#0f9488;
+    --paper:#f6f8fb;      /* page background */
+    --line:#dde4ee;
+    --text:#1b2434;
+    --muted:#5b687a
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--paper);line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-block;padding:15px 30px;border-radius:9px;font-weight:800;font-size:1.05rem;text-decoration:none;transition:transform .12s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--teal);color:#06251f}
+  .btn-ghost{background:transparent;color:#e7f6f3;border:2px solid var(--teal)}
+
+  /* HEADER */
+  header{background:var(--ink);padding:16px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center}
+  .brand{color:#fff;font-weight:800;font-size:1.35rem;letter-spacing:.5px}
+  .brand span{color:var(--teal)}
+  .header-phone{color:var(--teal);text-decoration:none;font-weight:800;font-size:1.05rem}
+
+  /* HERO */
+  .hero{background:linear-gradient(160deg,#0b1220 0%,#12234a 60%,#0f9488 160%);color:#fff;text-align:center;padding:84px 0 72px}
+  .hero h1{font-size:2.7rem;line-height:1.15;max-width:820px;margin:0 auto 18px}
+  .hero h1 em{color:var(--teal);font-style:normal}
+  .hero p.sub{font-size:1.2rem;color:#c5d2e4;max-width:700px;margin:0 auto 30px}
+  .hero .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero .trust{margin-top:26px;font-size:.98rem;color:#c5d2e4}
+  .hero .trust b{color:var(--teal)}
+  .hero .area{margin-top:12px;font-size:.92rem;color:#8fa2bd;letter-spacing:.5px}
+
+  /* SECTION */
+  section{padding:64px 0}
+  .section-title{text-align:center;font-size:2rem;margin-bottom:8px}
+  .section-sub{text-align:center;color:var(--muted);max-width:660px;margin:0 auto 40px}
+  .alt{background:#fff}
+
+  /* SERVICE PILLARS */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px 26px;box-shadow:0 3px 12px rgba(11,18,32,.06)}
+  .alt .card{background:var(--paper)}
+  .card .ico{font-size:2.3rem;margin-bottom:12px}
+  .card h3{font-size:1.25rem;margin-bottom:10px;color:var(--ink)}
+  .card p{color:var(--muted)}
+  .card .from{margin-top:12px;font-weight:800;color:var(--teal-dark)}
+
+  /* WHY */
+  .why{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:880px;margin:0 auto}
+  .why div{display:flex;gap:14px;align-items:flex-start}
+  .why .e{font-size:1.6rem;flex-shrink:0}
+  .why h3{font-size:1.1rem}
+  .why p{color:var(--muted);font-size:.97rem}
+
+  /* STEPS */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+  .step .num{width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--teal);font-weight:800;font-size:1.3rem;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .step h3{margin-bottom:6px}
+  .step p{color:var(--muted)}
+
+  /* PRICING */
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px rgba(11,18,32,.07)}
+  th,td{text-align:left;padding:14px 18px;border-bottom:1px solid #eef1f6}
+  th{background:var(--ink);color:#fff;font-size:.95rem}
+  td.price{font-weight:800;color:var(--teal-dark);white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  .price-note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:16px}
+
+  /* CASE STUDY */
+  .case{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:12px;padding:30px 30px;box-shadow:0 3px 12px rgba(11,18,32,.06)}
+  .case h3{color:var(--ink);margin-bottom:10px;font-size:1.3rem}
+  .case p{color:var(--muted);margin-bottom:12px}
+  .case ul{color:var(--muted);margin:0 0 14px 20px}
+  .case a{color:var(--teal-dark);font-weight:800}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:0 auto}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:12px;box-shadow:0 2px 8px rgba(11,18,32,.05)}
+  .alt .faq details{background:var(--paper)}
+  .faq summary{cursor:pointer;font-weight:700;padding:16px 18px;color:var(--ink)}
+  .faq details[open] summary{border-bottom:1px solid var(--line)}
+  .faq details p{padding:14px 18px;color:var(--muted)}
+
+  /* CONTACT FORM */
+  .contact{background:var(--ink);color:#fff;text-align:center}
+  .contact .section-title{color:#fff}
+  .contact .section-sub{color:#c5d2e4}
+  .contact form{max-width:520px;margin:24px auto 0;text-align:left}
+  .contact label{display:block;font-weight:600;margin:14px 0 5px;font-size:.95rem}
+  .contact input,.contact textarea{width:100%;padding:12px 14px;border-radius:7px;border:none;font-size:1rem;font-family:inherit}
+  .contact textarea{min-height:90px;resize:vertical}
+  .contact .row{display:flex;gap:12px}
+  .contact .row>div{flex:1}
+  .contact button{margin-top:20px;width:100%;cursor:pointer;border:none}
+  .contact button:disabled{opacity:.6;cursor:default}
+  .contact .or{margin:22px 0 4px;color:#8fa2bd}
+  .contact .or a{color:var(--teal);font-weight:800;text-decoration:none}
+  #formResult{margin-top:16px;font-weight:700;min-height:1.4em}
+  #formResult.ok{color:#7ee2c9}
+  #formResult.err{color:#ff9b8a}
+
+  /* FOOTER */
+  footer{background:#070d18;color:#8fa2bd;text-align:center;padding:40px 0;font-size:.95rem}
+  footer .brand-f{color:#fff;font-weight:800;font-size:1.2rem;margin-bottom:8px}
+  footer .brand-f span{color:var(--teal)}
+  footer a{color:var(--teal);text-decoration:none;font-weight:700}
+
+  /* MOBILE STICKY BAR */
+  .sticky-call{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--teal);color:#06251f;text-align:center;padding:14px;font-weight:800;font-size:1.1rem;text-decoration:none;box-shadow:0 -2px 12px rgba(0,0,0,.3)}
+
+  @media(max-width:780px){
+    .hero h1{font-size:2.05rem}
+    .hero p.sub{font-size:1.1rem}
+    .cards,.steps{grid-template-columns:1fr}
+    .why{grid-template-columns:1fr}
+    .header-phone{display:none}
+    body{padding-bottom:56px}
+    .sticky-call{display:block}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">BACKSTOP<span>AI</span></div>
+    <a class="header-phone" href="tel:7604106887">(760) 410-6887</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <h1>AI for your business that <em>doesn't break in week two</em>.</h1>
+    <p class="sub">Backstop AI builds the text-answering, paperwork-sorting, customer-chasing automation small businesses keep hearing they "should have" — fixed price, tested like it matters, and watched every month so it keeps working.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="sms:7604106887">Text About Your Project — (760) 410-6887</a>
+      <a class="btn btn-ghost" href="#contact">Get a Callback</a>
+    </div>
+    <div class="trust"><b>✓</b> Fixed-price builds &nbsp; <b>✓</b> You approve every message the AI sends &nbsp; <b>✓</b> 10+ years QA engineering</div>
+    <div class="area">North San Diego County — Vista · Oceanside · Carlsbad · Escondido · Encinitas · San Marcos — and remote</div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section>
+  <div class="wrap">
+    <h2 class="section-title">What We Build</h2>
+    <p class="section-sub">Three ways to get hours of busywork off your plate. Most clients start small and grow into the AI work.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">🤖</div>
+        <h3>AI That Handles the Busywork</h3>
+        <p>An AI layer that reads your inbound texts and emails, drafts the replies, sorts the leads from the noise, and escalates anything it isn't sure about. <strong>The AI drafts — you approve.</strong> Nothing reaches a customer without you.</p>
+        <div class="from">Fixed quote, typical builds $1,500–$5,000</div>
+      </div>
+      <div class="card">
+        <div class="ico">🌐</div>
+        <h3>Websites That Get Found</h3>
+        <p>A fast one-page site built to turn clicks into calls — plus the part most web guys skip: Google Business Profile, Bing Places, and the AI-search setup that gets you recommended when people ask ChatGPT "who should I call?"</p>
+        <div class="from">From $750 · $0/mo hosting</div>
+      </div>
+      <div class="card">
+        <div class="ico">⚙️</div>
+        <h3>Automation &amp; Rescue Jobs</h3>
+        <p>Scrapers, spreadsheet automation, internal tools, invoice wrangling — and fixing the AI thing somebody else built that stopped working. Small fixed-price jobs welcome; that's how most clients meet us.</p>
+        <div class="from">From $250</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="section-title">Why a QA Engineer Builds Better AI</h2>
+    <p class="section-sub">Anyone can prompt an AI into doing something once. Making it do the right thing every time, in production, with your customers — that's a reliability problem. Reliability is a career, and it's ours.</p>
+    <div class="why">
+      <div><div class="e">🧪</div><div><h3>Tested before it touches a customer</h3><p>Every build ships with a test suite — and you watch it pass before go-live. Ten-plus years of test automation discipline behind it.</p></div></div>
+      <div><div class="e">🎛️</div><div><h3>You stay on the Submit button</h3><p>The AI drafts and suggests; a human approves anything outbound. When it's unsure, it escalates to you — it never guesses.</p></div></div>
+      <div><div class="e">📈</div><div><h3>Watched every month</h3><p>AI models get retired, costs drift, edge cases show up in week three. The monthly retainer means we catch it before you ever notice.</p></div></div>
+      <div><div class="e">💵</div><div><h3>Fixed price, no hourly meter</h3><p>Discovery produces a written quote. That's the price. Speed is our margin — not your bill.</p></div></div>
+    </div>
+    <div style="text-align:center;margin-top:36px">
+      <a class="btn btn-primary" href="sms:7604106887">Text Us What's Eating Your Time</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap">
+    <h2 class="section-title">How It Works</h2>
+    <p class="section-sub"></p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Discovery — $300 flat</h3><p>A working session that turns "we should use AI" into a written spec and fixed quote. You keep the plan either way.</p></div>
+      <div class="step"><div class="num">2</div><h3>Build — fixed quote</h3><p>We build it, guardrail it, and test it in front of you. Docs and handoff included. Typical first build: 1–3 weeks.</p></div>
+      <div class="step"><div class="num">3</div><h3>Keep it running — from $150/mo</h3><p>Monitoring, fixes, model updates, and cost watch. This is why it still works in month six.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="section-title">Straight-Up Pricing</h2>
+    <p class="section-sub">Numbers up front — the same ones you'd get on the phone. Every build is quoted in writing from discovery before a dollar changes hands.</p>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Discovery session (written spec + quote you keep)</td><td class="price">$300 flat</td></tr>
+      <tr><td>Website + get-found package (site, Google &amp; Bing profiles, review system)</td><td class="price">from $750</td></tr>
+      <tr><td>Website care plan (edits, review replies, monthly report)</td><td class="price">$100/mo</td></tr>
+      <tr><td><strong>AI build</strong> (text/email triage, drafting, back-office automation)</td><td class="price">$1,500–$5,000</td></tr>
+      <tr><td><strong>Managed AI retainer</strong> (monitoring, fixes, model migrations)</td><td class="price">$150–$500/mo</td></tr>
+      <tr><td>Automation odd jobs (scrapers, spreadsheets, internal tools)</td><td class="price">from $250</td></tr>
+    </table>
+    <p class="price-note">Discovery fee is credited toward your build if you go ahead within 30 days.</p>
+  </div>
+</section>
+
+<!-- CASE STUDY / PROOF -->
+<section>
+  <div class="wrap">
+    <h2 class="section-title">Recent Work</h2>
+    <p class="section-sub">Real builds you can click on — not a stock-photo portfolio.</p>
+    <div class="case">
+      <h3>Rust &amp; Roll Hauling — junk removal, North County</h3>
+      <p>One-page site built to turn a click into a booked pickup:</p>
+      <ul>
+        <li>Loads in under a second — passes Google's 2026 speed bar (most local competitors on WordPress don't).</li>
+        <li>Quote form with spam protection that emails the owner directly; sticky tap-to-call on mobile.</li>
+        <li>AI-search-ready FAQ and structured business data, so it can be found and quoted by Google AI and ChatGPT.</li>
+        <li><strong>$0/month hosting.</strong> No page builder subscription, no plugin bills.</li>
+      </ul>
+      <p><a href="https://oballing88.github.io/rust-and-roll-site/" target="_blank" rel="noopener">See it live →</a></p>
+      <p>Up next for the same client: an AI text-triage agent that reads inbound job requests and drafts the replies — currently in final testing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt" id="faq">
+  <div class="wrap">
+    <h2 class="section-title">Questions Owners Actually Ask</h2>
+    <p class="section-sub">Straight answers — the same ones you'd get over the phone.</p>
+    <div class="faq">
+      <details>
+        <summary>What does "AI implementation" actually mean for a business like mine?</summary>
+        <p>Concrete jobs, not chatbots for the sake of it: an assistant that reads your inbound texts and drafts replies for you to approve, software that sorts invoices or leads into your spreadsheet, follow-up messages that go out on time. If a task is repetitive and lives in text, email, or a spreadsheet, it's probably automatable.</p>
+      </details>
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>Discovery is $300 flat and produces a written quote — typical first builds run $1,500–$5,000 fixed, plus $150–$500/month if you want us watching it. A website with the get-found setup starts at $750 with $0/month hosting. Small automation jobs start at $250.</p>
+      </details>
+      <details>
+        <summary>Will the AI talk to my customers without me knowing?</summary>
+        <p>No — that's the house rule. The AI drafts; you approve anything that goes out. Anything it's not sure about gets escalated to you instead of guessed at. Full autonomy is possible later, once it's earned your trust on real traffic — never on day one.</p>
+      </details>
+      <details>
+        <summary>Do I need anything technical to get started?</summary>
+        <p>No. If you can forward emails and answer a few questions about how jobs come in today, discovery covers the rest. We host and operate everything in our managed cloud — there's nothing for you to install, patch, or babysit.</p>
+      </details>
+      <details>
+        <summary>Why is there a monthly fee after the build?</summary>
+        <p>Because AI doesn't stay working by itself: models get retired on a schedule, usage costs drift, and real customers find edge cases week one never showed. The retainer is us catching those before you do. Skip it if you like — the build still comes with docs and a handoff — but most clients keep it.</p>
+      </details>
+      <details>
+        <summary>Can you just build me a website?</summary>
+        <p>Yes. From $750 you get a fast one-page site built to turn visits into calls, plus Google Business Profile and Bing Places set up and a simple system for collecting reviews — the part that actually gets you found. Hosting costs $0/month.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="section-title">Tell Us What's Eating Your Time</h2>
+    <p class="section-sub">Two sentences is plenty. You'll hear back within one business day — from a person.</p>
+    <form id="leadForm">
+      <input type="hidden" name="access_key" value="e672aecb-6666-4fff-8ac3-7b26e23c9f9f">
+      <input type="hidden" name="subject" value="New Backstop AI lead from the website">
+      <input type="hidden" name="from_name" value="Backstop AI Website">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel">
+        </div>
+      </div>
+      <label for="business">Business name <span style="font-weight:400;color:#8fa2bd">(optional)</span></label>
+      <input type="text" id="business" name="business" autocomplete="organization">
+      <label for="details">What should AI take off your plate?</label>
+      <textarea id="details" name="details" placeholder="e.g. I miss texts while I'm on jobs and lose the lead…"></textarea>
+      <!-- hCaptcha (free tier) — enforcement enabled in the Web3Forms dashboard for this key -->
+      <div class="h-captcha" data-captcha="true" data-theme="dark" style="margin:14px 0"></div>
+      <button class="btn btn-primary" type="submit">Get My Callback</button>
+      <div id="formResult"></div>
+    </form>
+    <p class="or">Prefer to skip the form? <a href="sms:7604106887">Text (760) 410-6887</a> — it goes to the same person.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand-f">BACKSTOP<span>AI</span></div>
+    <p>AI implementation &amp; automation with QA discipline · North San Diego County &amp; remote</p>
+    <p><a href="tel:7604106887">(760) 410-6887</a> · <a href="sms:7604106887">text us</a></p>
+  </div>
+</footer>
+
+<a class="sticky-call" href="sms:7604106887">📱 Text About Your Project</a>
+
+<script>
+const form=document.getElementById('leadForm'),result=document.getElementById('formResult');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  const fd=new FormData(form),data=Object.fromEntries(fd);
+  if(data.botcheck)return;
+  // hCaptcha must be solved before we send (FormData picks the token up automatically).
+  if(!data['h-captcha-response']){
+    result.className='err';
+    result.textContent='Please check the "I am human" box above, then resubmit.';
+    return;
+  }
+  const btn=form.querySelector('button');
+  btn.disabled=true;result.className='';result.textContent='Sending…';
+  fetch('https://api.web3forms.com/submit',{method:'POST',body:fd})
+    .then(r=>r.json())
+    .then(res=>{
+      if(res.success){
+        result.className='ok';
+        result.textContent='Got it — you\'ll get a call or text back within one business day.';
+        form.reset();
+        if(window.hcaptcha)hcaptcha.reset();
+      }else{
+        result.className='err';
+        result.textContent='Something went wrong — just text (760) 410-6887 instead.';
+      }
+    })
+    .catch(()=>{
+      result.className='err';
+      result.textContent='Network hiccup — text (760) 410-6887 and we\'ll take it from there.';
+    })
+    .finally(()=>{btn.disabled=false});
+});
+</script>
+<!-- Web3Forms client script — renders the hCaptcha widget above. -->
+<script src="https://web3forms.com/client/script.js" async defer></script>
+</body>
+</html>

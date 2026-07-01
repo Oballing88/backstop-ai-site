@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oballing88.github.io/backstop-ai-site/sitemap.xml
